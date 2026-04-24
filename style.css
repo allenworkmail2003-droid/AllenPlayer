@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  background: #121212;
+  color: white;
+  font-family: sans-serif;
+}
+
+#header {
+  background: #000;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+#sectionTitle {
+  padding: 8px;
+  color: #1db954;
+  font-weight: bold;
+}
+
+.card {
+  padding: 12px;
+  border-bottom: 1px solid #222;
+}
+
+.card.active {
+  background: #1db954;
+  color: black;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: #aaa;
+}
+
+#nowPlayingBar {
+  position: fixed;
+  bottom: 30px;
+  width: 100%;
+  background: #000;
+  padding: 8px;
+  font-size: 12px;
+}
+
+#softkeys {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  background: black;
+  padding: 5px;
+}
